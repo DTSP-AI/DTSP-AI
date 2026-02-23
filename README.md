@@ -62,7 +62,7 @@ I build production multi-agent systems that automate complex business workflows 
 | | |
 |---|---|
 | **[Fight Analyst](https://github.com/DTSP-AI/fight-analyst)** | AI-powered combat sports analysis platform. LangGraph multi-agent system that processes fight footage through specialized analyst, validator, and scoring agents. Next.js 15, FastAPI, Framer Motion. |
-| **[HypnoAgent](https://github.com/DTSP-AI/numen-ai)** | Voice-enabled AI therapy platform with real-time conversational agents. Contract-based agent creation, LiveKit voice pipeline (Deepgram STT → LLM → ElevenLabs TTS), semantic memory via Mem0. |
+| **[NumenAI](https://github.com/DTSP-AI/numen-ai)** | Voice-enabled AI agent platform with real-time conversational agents. Contract-based agent creation, LiveKit voice pipeline (Deepgram STT → LLM → ElevenLabs TTS), semantic memory via Mem0. |
 
 ---
 
